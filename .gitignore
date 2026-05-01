@@ -1,0 +1,4 @@
+data/wordlists/
+data/common_passwords.txt
+__pycache__/
+.pytest_cache/
